@@ -19,28 +19,116 @@ h2{font-size:24px;line-height:1.25;margin:48px 0 12px}p,ul{max-width:66ch}li{mar
 .shot{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;margin:32px 0}
 dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px 40px;margin:0}dt{font-weight:650}dd{margin:4px 0 0;color:var(--soft)}
 footer{margin-top:48px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}.date{color:var(--soft)}
+:root{--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+.eyebrow{font-size:14px;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin:32px 0 0}
+.hero h1{margin-top:10px;max-width:13ch;font-size:clamp(38px,7.5vw,62px);line-height:1.05}
+.hero .lead{max-width:40ch;font-size:clamp(20px,2.7vw,24px);line-height:1.45;color:var(--ink)}
+.facts{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:28px 32px;border-top:1px solid var(--line);padding:24px 0 0;margin:40px 0 0}
+.facts dt{font-size:15px;line-height:1.3;font-weight:650}
+.facts dt b{display:block;font-size:44px;line-height:1.05;font-weight:650;color:var(--teal);font-variant-numeric:tabular-nums;letter-spacing:-.02em;margin-bottom:6px}
+.index{list-style:none;padding:0;margin:48px 0 0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 40px}
+.index li{margin:0;border-top:1px solid var(--line)}
+.index a{display:flex;gap:14px;padding:12px 0;text-decoration:none;color:var(--ink);font-weight:600}
+.index a span{flex:none;color:var(--teal);font-variant-numeric:tabular-nums}
+.index a:hover,.index a:focus-visible{color:var(--teal)}
+.principle{border-top:1px solid var(--line);margin-top:64px;padding-top:40px;scroll-margin-top:12px}
+.p-head{display:flex;gap:16px;align-items:center;margin:0 0 20px}
+.p-icon{flex:none;width:52px;height:52px;border-radius:50%;background:var(--tint);color:var(--teal);display:grid;place-items:center}
+.p-icon svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.p-num{display:block;font-size:13px;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+.p-head h2{margin:2px 0 0;font-size:clamp(25px,4vw,32px);letter-spacing:-.01em;text-wrap:balance}
+.say{font-family:var(--serif);font-style:italic;font-size:clamp(19px,2.6vw,23px);line-height:1.45;border-left:3px solid var(--teal);padding:2px 0 2px 20px;margin:0 0 24px;max-width:34em}
+.promise{font-family:var(--serif);font-size:clamp(28px,5vw,42px);line-height:1.2;color:var(--teal);margin:28px 0;max-width:22ch;text-wrap:balance}
+h3{font-size:20px;line-height:1.3;margin:40px 0 8px}
+figure{margin:32px 0}figcaption{color:var(--soft);font-size:15px;margin-top:12px;max-width:66ch}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.panel{border:1px solid var(--line);border-radius:10px;padding:20px}
+.panel.ours{border-color:var(--teal);background:var(--tint)}
+.panel h4{margin:0 0 14px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.panel.ours h4{color:var(--teal)}
+.panel p{margin:14px 0 0;font-size:15px;line-height:1.5;color:var(--soft)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.hop{display:inline-flex;align-items:center;gap:8px}
+.node{border:1.5px solid var(--ink);border-radius:8px;padding:6px 10px;font-size:14px;font-weight:600;background:var(--bg)}
+.node.ghost{border-style:dashed;border-color:var(--soft);color:var(--soft);font-weight:500}
+.arrow{color:var(--soft)}
+.dots{display:block;width:100%;max-width:340px;height:auto}
+.dots .on{fill:var(--teal)}.dots .off{fill:none;stroke:var(--soft);stroke-width:1.2;opacity:.55}
+.stage{border:1px solid var(--line);border-radius:10px;padding:32px 16px;display:grid;place-items:center}
+.toast{position:relative;overflow:hidden;display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;max-width:100%;background:var(--tint);border:1.5px solid var(--teal);border-radius:8px;padding:10px 16px 14px;font-size:15px}
+.toast b{color:var(--teal);text-decoration:underline;font-weight:650}
+.toast i{font-style:normal;color:var(--soft)}
+.toast::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--teal);transform-origin:left;animation:run 7s linear infinite}
+.toast:hover::after{animation-play-state:paused}
+@keyframes run{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+@media(prefers-reduced-motion:reduce){.toast::after{animation:none;transform:scaleX(.6)}}
+.measures{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px 32px;margin:24px 0 0}
+.measure{border-top:3px solid var(--teal);padding-top:12px}
+.measure strong{display:block;font-size:42px;line-height:1.1;color:var(--teal);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.measure span{display:block;margin-top:6px;color:var(--soft);font-size:16px;line-height:1.5}
+.ticks{list-style:none;padding:0;margin:20px 0 0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:0 40px}
+.ticks li{position:relative;margin:0;padding:11px 0 11px 30px;border-top:1px solid var(--line);font-size:16px;line-height:1.5}
+.ticks li::before{content:"";position:absolute;left:4px;top:17px;width:13px;height:7px;border-left:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(-45deg)}
+.costs{border:1px solid var(--line);border-radius:10px;padding:4px 24px 16px;margin-top:64px}
+.costs h2{margin-top:24px}.costs ul{list-style:none;padding:0}
+.costs li{position:relative;padding-left:26px;margin:10px 0}
+.costs li::before{content:"";position:absolute;left:2px;top:.78em;width:12px;height:2px;background:var(--soft)}
+.closing{margin-top:64px}
+.cta{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:20px}
+.btn{display:inline-block;background:var(--teal);color:var(--bg);text-decoration:none;font-weight:650;padding:10px 18px;border-radius:8px}
+.home h1{max-width:16ch;font-size:clamp(36px,6.5vw,56px);line-height:1.08}
+.band{border-top:1px solid var(--line);margin-top:64px;padding-top:8px}
+.band h2{font-size:clamp(24px,3.4vw,28px);letter-spacing:-.01em}
+.features{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px 40px;margin-top:28px}
+.features div{display:grid;grid-template-columns:44px 1fr;column-gap:14px;align-content:start}
+.f-icon{grid-row:1/3;width:44px;height:44px;border-radius:50%;background:var(--tint);color:var(--teal);display:grid;place-items:center}
+.f-icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 </style>
 </head>
 <body>
 <header><a class="brand" href="index.html"><img src="img/icon.png" alt="">Markhaven</a>
-<nav><a href="index.html#support">Support</a><a href="privacy.html">Privacy policy</a></nav></header>
+<nav><a href="philosophy.html">Our philosophy</a><a href="index.html#support">Support</a><a href="privacy.html">Privacy policy</a></nav></header>
 <main>
+<section class="hero home">
 <h1>Bookmarks you can find again, kept private</h1>
 <p class="lead">Markhaven adds tags, notes and offline copies to your browser’s own bookmarks. Nobody, including us, can read them.</p>
 <p class="stores">Markhaven is on its way to the browser stores. The links will be here soon.</p>
+</section>
 <img class="shot" src="img/manager.png" width="1280" height="800" alt="The Markhaven window: tags on the left and a list of bookmarks with their tags and notes.">
+<section class="band">
 <h2>What it does</h2>
-<dl><div><dt>Tags and notes</dt><dd>File a page in a folder, add tags as you type, and note why you kept it.</dd></div>
-<div><dt>Offline copies</dt><dd>Save a page or a PDF and read it later, even if it disappears from the web.</dd></div>
-<div><dt>Forgiving search</dt><dd>Find a bookmark even with a typing mistake, or search inside the pages you saved.</dd></div>
-<div><dt>Broken links and duplicates</dt><dd>See which bookmarks no longer answer and which ones you have twice. You decide what goes.</dd></div>
-<div><dt>Your browser’s own bookmarks</dt><dd>Markhaven works on top of the bookmarks you already have. Remove it, and they stay.</dd></div>
-<div><dt>Easy to move</dt><dd>Save everything in one file and load it on another computer.</dd></div>
+<p>You saved the page for a reason. Markhaven keeps the reason with it, and helps you find the page again.</p>
+<dl class="features">
+<div><span class="f-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12V5a1 1 0 0 1 1-1h7l8 8-8 8z"/><circle cx="8.5" cy="8.5" r="1.2"/></svg></span><dt>Tags and notes</dt><dd>File a page in a folder, add tags as you type, and note why you kept it.</dd></div>
+<div><span class="f-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></span><dt>Offline copies</dt><dd>Save a page or a PDF and read it later, even if it disappears from the web.</dd></div>
+<div><span class="f-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.6-4.6"/></svg></span><dt>Forgiving search</dt><dd>Find a bookmark even with a typing mistake, or search inside the pages you saved.</dd></div>
+<div><span class="f-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4l9 16H3z"/><path d="M12 10v5M12 17.6v.2"/></svg></span><dt>Broken links and duplicates</dt><dd>See which bookmarks no longer answer and which ones you have twice. You decide what goes.</dd></div>
+<div><span class="f-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></svg></span><dt>Your browser’s own bookmarks</dt><dd>Markhaven works on top of the bookmarks you already have. Remove it, and they stay.</dd></div>
+<div><span class="f-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h16v11H4z"/><path d="M4 8l2-4h12l2 4M10 12h4"/></svg></span><dt>Easy to move</dt><dd>Save everything in one file and load it on another computer.</dd></div>
 </dl>
+</section>
+<section class="band">
 <h2>Private by design</h2>
+<p class="promise">Nobody, including us, can read your bookmarks.</p>
 <p>Markhaven has no account, no server and no tracking. It contacts a website only when you save a copy of a page or check your links, and it goes there directly. The <a href="privacy.html">privacy policy</a> has the details.</p>
+</section>
+<section class="band">
+<h2>Made with care</h2>
+<p>Markhaven does one small job, and we have spent 146 versions on how that should feel. Seven principles came out of that work, from a privacy promise we can actually keep to a list that holds still under your pointer.</p>
+<ol class="index" aria-label="The seven principles">
+<li><a href="philosophy.html#p1"><span>01</span>Private by design</a></li>
+<li><a href="philosophy.html#p2"><span>02</span>Asks for little</a></li>
+<li><a href="philosophy.html#p3"><span>03</span>Nothing leaves without you</a></li>
+<li><a href="philosophy.html#p4"><span>04</span>Your browser’s own bookmarks, your own copies</a></li>
+<li><a href="philosophy.html#p5"><span>05</span>The same everywhere</a></li>
+<li><a href="philosophy.html#p6"><span>06</span>Calm and light</a></li>
+<li><a href="philosophy.html#p7"><span>07</span>Thoughtful in the small things</a></li>
+</ol>
+<p class="cta"><a class="btn" href="philosophy.html">Read our philosophy</a></p>
+</section>
+<section class="band">
 <h2 id="support">Support</h2>
 <p>Write to <a href="mailto:markhaven.bookmarkmanager@gmail.com">markhaven.bookmarkmanager@gmail.com</a> with a question or a problem. It helps to include your browser, your computer’s system and the Markhaven version, which is at the bottom of the Settings window. Please leave out bookmarks you would rather keep to yourself.</p>
+</section>
 </main>
 <footer>© 2026 Markhaven. This website sets no cookies and loads nothing from other sites.</footer>
 </body>
