@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markhaven: your feedback</title>
+<meta name="description" content="Ask for a feature, leave a comment or write a review, and see where each idea stands.">
+<link rel="icon" href="img/icon.png">
+<style>
+:root{--ink:#1d2526;--soft:#4d5a5c;--line:#d5dedf;--teal:#0b5d63;--tint:#e6f3f4;--bg:#fff}
+@media(prefers-color-scheme:dark){:root{--ink:#e6ebeb;--soft:#a9b5b6;--line:#304144;--teal:#7fd0d7;--tint:#153034;--bg:#101819}}
+*{box-sizing:border-box}a{overflow-wrap:anywhere}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--teal)}header,main,footer{max-width:960px;margin:0 auto;padding:24px 16px}
+header{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.brand{display:flex;gap:12px;align-items:center;font-weight:650;font-size:20px;color:var(--ink);text-decoration:none}.brand img{width:36px;height:36px}
+nav{display:flex;flex-wrap:wrap;gap:20px}h1{font-size:clamp(32px,6vw,48px);line-height:1.12;letter-spacing:-.02em;margin:32px 0 16px;max-width:17ch;text-wrap:balance}
+h2{font-size:24px;line-height:1.25;margin:48px 0 12px}p,ul{max-width:66ch}li{margin:6px 0}.lead{font-size:20px;color:var(--soft)}
+.stores{background:var(--tint);border-radius:8px;padding:16px 20px;margin:24px 0}
+.shot{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;margin:32px 0}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px 40px;margin:0}dt{font-weight:650}dd{margin:4px 0 0;color:var(--soft)}
+footer{margin-top:48px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}.date{color:var(--soft)}
+:root{--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+.eyebrow{font-size:14px;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin:32px 0 0}
+.hero h1{margin-top:10px;max-width:13ch;font-size:clamp(38px,7.5vw,62px);line-height:1.05}
+.hero .lead{max-width:40ch;font-size:clamp(20px,2.7vw,24px);line-height:1.45;color:var(--ink)}
+.facts{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:28px 32px;border-top:1px solid var(--line);padding:24px 0 0;margin:40px 0 0}
+.facts dt{font-size:15px;line-height:1.3;font-weight:650}
+.facts dt b{display:block;font-size:44px;line-height:1.05;font-weight:650;color:var(--teal);font-variant-numeric:tabular-nums;letter-spacing:-.02em;margin-bottom:6px}
+.index{list-style:none;padding:0;margin:48px 0 0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 40px}
+.index li{margin:0;border-top:1px solid var(--line)}
+.index a{display:flex;gap:14px;padding:12px 0;text-decoration:none;color:var(--ink);font-weight:600}
+.index a span{flex:none;color:var(--teal);font-variant-numeric:tabular-nums}
+.index a:hover,.index a:focus-visible{color:var(--teal)}
+.principle{border-top:1px solid var(--line);margin-top:64px;padding-top:40px;scroll-margin-top:12px}
+.p-head{display:flex;gap:16px;align-items:center;margin:0 0 20px}
+.p-icon{flex:none;width:52px;height:52px;border-radius:50%;background:var(--tint);color:var(--teal);display:grid;place-items:center}
+.p-icon svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.p-num{display:block;font-size:13px;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+.p-head h2{margin:2px 0 0;font-size:clamp(25px,4vw,32px);letter-spacing:-.01em;text-wrap:balance}
+.say{font-family:var(--serif);font-style:italic;font-size:clamp(19px,2.6vw,23px);line-height:1.45;border-left:3px solid var(--teal);padding:2px 0 2px 20px;margin:0 0 24px;max-width:34em}
+.promise{font-family:var(--serif);font-size:clamp(28px,5vw,42px);line-height:1.2;color:var(--teal);margin:28px 0;max-width:22ch;text-wrap:balance}
+h3{font-size:20px;line-height:1.3;margin:40px 0 8px}
+figure{margin:32px 0}figcaption{color:var(--soft);font-size:15px;margin-top:12px;max-width:66ch}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.panel{border:1px solid var(--line);border-radius:10px;padding:20px}
+.panel.ours{border-color:var(--teal);background:var(--tint)}
+.panel h4{margin:0 0 14px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.panel.ours h4{color:var(--teal)}
+.panel p{margin:14px 0 0;font-size:15px;line-height:1.5;color:var(--soft)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.hop{display:inline-flex;align-items:center;gap:8px}
+.node{border:1.5px solid var(--ink);border-radius:8px;padding:6px 10px;font-size:14px;font-weight:600;background:var(--bg)}
+.node.ghost{border-style:dashed;border-color:var(--soft);color:var(--soft);font-weight:500}
+.arrow{color:var(--soft)}
+.dots{display:block;width:100%;max-width:340px;height:auto}
+.dots .on{fill:var(--teal)}.dots .off{fill:none;stroke:var(--soft);stroke-width:1.2;opacity:.55}
+.stage{border:1px solid var(--line);border-radius:10px;padding:32px 16px;display:grid;place-items:center}
+.toast{position:relative;overflow:hidden;display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;max-width:100%;background:var(--tint);border:1.5px solid var(--teal);border-radius:8px;padding:10px 16px 14px;font-size:15px}
+.toast b{color:var(--teal);text-decoration:underline;font-weight:650}
+.toast i{font-style:normal;color:var(--soft)}
+.toast::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--teal);transform-origin:left;animation:run 7s linear infinite}
+.toast:hover::after{animation-play-state:paused}
+@keyframes run{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+@media(prefers-reduced-motion:reduce){.toast::after{animation:none;transform:scaleX(.6)}}
+.measures{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px 32px;margin:24px 0 0}
+.measure{border-top:3px solid var(--teal);padding-top:12px}
+.measure strong{display:block;font-size:42px;line-height:1.1;color:var(--teal);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.measure span{display:block;margin-top:6px;color:var(--soft);font-size:16px;line-height:1.5}
+.ticks{list-style:none;padding:0;margin:20px 0 0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:0 40px}
+.ticks li{position:relative;margin:0;padding:11px 0 11px 30px;border-top:1px solid var(--line);font-size:16px;line-height:1.5}
+.ticks li::before{content:"";position:absolute;left:4px;top:17px;width:13px;height:7px;border-left:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(-45deg)}
+.costs{border:1px solid var(--line);border-radius:10px;padding:4px 24px 16px;margin-top:64px}
+.costs h2{margin-top:24px}.costs ul{list-style:none;padding:0}
+.costs li{position:relative;padding-left:26px;margin:10px 0}
+.costs li::before{content:"";position:absolute;left:2px;top:.78em;width:12px;height:2px;background:var(--soft)}
+.closing{margin-top:64px}
+.stores .cta{margin:0}.stores p+p{margin:12px 0 0}.video{max-width:640px}.video img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+.cta{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:20px}
+.btn{display:inline-block;background:var(--teal);color:var(--bg);text-decoration:none;font-weight:650;padding:10px 18px;border-radius:8px}
+.home h1{max-width:16ch;font-size:clamp(36px,6.5vw,56px);line-height:1.08}
+.band{border-top:1px solid var(--line);margin-top:64px;padding-top:8px}
+.band h2{font-size:clamp(24px,3.4vw,28px);letter-spacing:-.01em}
+.features{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px 40px;margin-top:28px}
+.features div{display:grid;grid-template-columns:44px 1fr;column-gap:14px;align-content:start}
+.f-icon{grid-row:1/3;width:44px;height:44px;border-radius:50%;background:var(--tint);color:var(--teal);display:grid;place-items:center}
+.f-icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:40px 0 24px}
+.ways .panel{display:flex;flex-direction:column}.ways h2{font-size:20px;margin:0 0 6px}
+.ways .panel p{margin:0 0 18px;font-size:16px}.ways .panel .cta{margin:auto 0 0;gap:10px}
+.small{font-size:15px;color:var(--soft)}
+.ideas{list-style:none;padding:0;margin:24px 0 0;max-width:none}
+.ideas li{display:grid;grid-template-columns:minmax(0,5fr) 7.5em minmax(0,7fr);gap:4px 24px;margin:0;padding:14px 0;border-top:1px solid var(--line)}
+.ideas b{font-weight:650}.ideas .state{color:var(--teal);font-weight:650}.ideas .why{color:var(--soft)}
+@media(max-width:680px){.ideas li{grid-template-columns:1fr}}
+.who{margin:-16px 0 28px 23px;color:var(--soft);font-size:15px}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html"><img src="img/icon.png" alt="">Markhaven</a>
+<nav><a href="philosophy.html">Our philosophy</a><a href="feedback.html">Your feedback</a><a href="index.html#support">Support</a><a href="privacy.html">Privacy policy</a></nav></header>
+<main>
+<section class="hero home">
+<h1>Tell us what would make it better</h1>
+<p class="lead">Markhaven has no tracking, so we only know how it works for you if you tell us.</p>
+</section>
+<div class="ways">
+<div class="panel"><h2>Ask for a feature</h2><p>Tell us what you were trying to do and what got in the way.</p><p class="cta"><a class="btn" href="mailto:markhaven.bookmarkmanager@gmail.com?subject=Markhaven%3A%20feature%20request&amp;body=What%20were%20you%20trying%20to%20do%3F%0D%0A%0D%0A%0D%0AWhat%20got%20in%20the%20way%3F%0D%0A%0D%0A%0D%0AWhat%20would%20help%3F%0D%0A%0D%0A%0D%0AYour%20browser%20and%20Markhaven%20version%2C%20if%20you%20like%20%28the%20version%20is%20at%20the%20bottom%20of%20the%20Settings%20window%29%3A%0D%0A">Email a request</a></p></div>
+<div class="panel"><h2>Leave a comment</h2><p>Something you like, something that reads oddly, or a question.</p><p class="cta"><a class="btn" href="mailto:markhaven.bookmarkmanager@gmail.com?subject=Markhaven%3A%20comment&amp;body=Your%20comment%3A%0D%0A%0D%0A%0D%0A%0D%0AMay%20we%20quote%20you%20on%20our%20website%3F%20Please%20keep%20one%20answer%3A%0D%0ANo%20/%20Yes%2C%20with%20my%20first%20name%20/%20Yes%2C%20without%20a%20name%0D%0A">Email a comment</a></p></div>
+<div class="panel"><h2>Write a review</h2><p>Say it in public, in the store where you got Markhaven.</p><p class="cta"><a class="btn" href="https://chromewebstore.google.com/detail/akbapjmcdaaklmiilebmficeobdcamah">Chrome</a><a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/feinhaogpjboodgacihjpdcmjebgdfoh">Edge</a></p></div>
+</div>
+<p class="small">The two email buttons open your own email program with a short form filled in. If nothing opens, write to <a href="mailto:markhaven.bookmarkmanager@gmail.com">markhaven.bookmarkmanager@gmail.com</a>. We read every message and answer when we can. Please leave out bookmarks you would rather keep to yourself. The <a href="privacy.html">privacy policy</a> says what happens to your email.</p>
+<section class="band">
+<h2>Ideas, and where they stand</h2>
+<p>Yours and ours, with the reason for each answer. We do not promise dates.</p>
+<ul class="ideas">
+<li><b>One button that checks every link</b><span class="state">Not planned</span><span class="why">It would show the pattern of everything you saved to anyone watching the connection. <a href="philosophy.html#p1">The longer story</a></span></li>
+<li><b>An account that keeps your bookmarks on our server</b><span class="state">Not planned</span><span class="why">Nobody, including us, can read your bookmarks. We want to keep it that way.</span></li>
+<li><b>Keeping two of your devices in step</b><span class="state">Considering</span><span class="why">Only if it is off until you turn it on, uses storage that is already yours, and is encrypted before it leaves. <a href="philosophy.html#p3">Our three conditions</a></span></li>
+<li><b>Your marks and notes on a saved picture, in one PDF file</b><span class="state">Done</span><span class="why">In Markhaven since version 2.37.00.</span></li>
+</ul>
+</section>
+
+</main>
+<footer>© 2026 Markhaven. This website sets no cookies and loads nothing from other sites.</footer>
+</body>
+</html>

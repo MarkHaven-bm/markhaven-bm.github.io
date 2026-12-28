@@ -73,6 +73,7 @@ figure{margin:32px 0}figcaption{color:var(--soft);font-size:15px;margin-top:12px
 .costs li{position:relative;padding-left:26px;margin:10px 0}
 .costs li::before{content:"";position:absolute;left:2px;top:.78em;width:12px;height:2px;background:var(--soft)}
 .closing{margin-top:64px}
+.stores .cta{margin:0}.stores p+p{margin:12px 0 0}.video{max-width:640px}.video img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
 .cta{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:20px}
 .btn{display:inline-block;background:var(--teal);color:var(--bg);text-decoration:none;font-weight:650;padding:10px 18px;border-radius:8px}
 .home h1{max-width:16ch;font-size:clamp(36px,6.5vw,56px);line-height:1.08}
@@ -86,17 +87,19 @@ figure{margin:32px 0}figcaption{color:var(--soft);font-size:15px;margin-top:12px
 </head>
 <body>
 <header><a class="brand" href="index.html"><img src="img/icon.png" alt="">Markhaven</a>
-<nav><a href="philosophy.html">Our philosophy</a><a href="index.html#support">Support</a><a href="privacy.html">Privacy policy</a></nav></header>
+<nav><a href="philosophy.html">Our philosophy</a><a href="feedback.html">Your feedback</a><a href="index.html#support">Support</a><a href="privacy.html">Privacy policy</a></nav></header>
 <main>
 <section class="hero">
 <p class="eyebrow">Our philosophy</p>
 <h1>Calm, exact, and privately yours.</h1>
-<p class="lead">Markhaven does one small job. It helps you find a page you saved. We have spent 146 versions on what it should do, what it should not, and how it should feel.</p>
-<p>A bookmark manager is a plain thing to make, and we like that about it. You open it when you need it, and you should never have to think about it. So most of our effort went into details you are not meant to notice: a list that holds still under your pointer, a privacy promise we can actually keep, a message that leaves you nothing to guess.</p>
+<p class="lead">Markhaven does one small job. It helps you find a page you saved. We have spent 152 versions on what it should do, what it should not, and how it should feel.</p>
+<p>Over the years we collected hundreds of bookmarks in the browsers of our personal computers and a work laptop. When we looked for a bookmark manager, each one we came across asked for something we did not want to give. Some keep your bookmarks on their server. Others have to be hosted on a server of your own, and still others come with a subscription or a purchase price. They fell short in other ways too. Some are strong in certain areas but lack features that are nice to have, and others are clunky to use.</p>
+<p>So we started to build one that is private, safe, free, feature-rich, and so intuitive that it feels like part of the browser.</p>
+<p>You open a bookmark manager when you need it, and you should never have to think about it. Most of our effort went into details you are not meant to notice: a list that holds still under your pointer, a privacy promise we can actually keep, a message that leaves you nothing to guess.</p>
 <p>Seven principles came out of that work. This page walks through them, with the decisions that put each one to the test.</p>
 </section>
 <dl class="facts">
-<div><dt><b>146</b>versions</dt><dd>The first public release is the 146th. Each one is written down, with what changed and why.</dd></div>
+<div><dt><b>152</b>versions</dt><dd>The first public release is the 152nd. Each one is written down, with what changed and why.</dd></div>
 <div><dt><b>0</b>servers</dt><dd>We run none. No account, no analytics, and nothing in your library ever reaches us.</dd></div>
 <div><dt><b>2</b>permissions added</dt><dd>In all those versions. Neither lets Markhaven see the page you are on.</dd></div>
 <div><dt><b>300+</b>automated tests</dt><dd>They run Markhaven in a real browser.</dd></div>
@@ -115,7 +118,7 @@ figure{margin:32px 0}figcaption{color:var(--soft);font-size:15px;margin-top:12px
 <p class="say">Everything stays on your computer. No account, no tracking, no analytics.</p>
 <p>Everything else on this page follows from one promise.</p>
 <p class="promise">Nobody, including us, can read your bookmarks.</p>
-<p>A promise like that is easy to write and hard to trust. So we built Markhaven in a way that takes our own good behavior out of the question. There is no Markhaven server. There is nothing to sign in to. Your tags, notes and offline copies live inside your browser, and nothing carries them to us.</p>
+<p>A promise like that is easy to write and hard to trust. So we built Markhaven in a way that takes our own good behavior out of the question. There is no Markhaven server, and none for you to set up. There is nothing to sign in to. Your tags, notes and offline copies live inside your browser, and nothing carries them to us.</p>
 <figure>
 <div class="pair">
 <div class="panel"><h4>With an account on a service</h4>
@@ -149,7 +152,7 @@ figure{margin:32px 0}figcaption{color:var(--soft);font-size:15px;margin-top:12px
 <section class="principle" id="p2">
 <div class="p-head"><span class="p-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l3 3M14 9l2 2"/></svg></span><div><span class="p-num">Principle 02</span><h2>Asks for little</h2></div></div>
 <p class="say">No new permission without a good reason. Website access only when you save copies or check links, and only if you allow it.</p>
-<p>Every permission an extension asks for is a small request for trust, and we count each one as a cost. Across all 146 versions Markhaven has asked for two more: one so that it can save your collections as files, and one for the check mark on its toolbar button.</p>
+<p>Every permission an extension asks for is a small request for trust, and we count each one as a cost. Across all 152 versions Markhaven has asked for two more: one so that it can save your collections as files, and one for the check mark on its toolbar button.</p>
 <p>That check mark is the decision we are fondest of. It tells you at a glance that a page is already saved. We built it back to front. Markhaven hands your browser the list of your bookmarked addresses, the browser does the comparing, and Markhaven is never told which page is open.</p>
 <p>Twice, the easy route to a feature ran through the permission that browsers describe as “Read your browsing history”. Both times we took the longer road.</p>
 <p>The smart parts follow the same rule. Tag suggestions, a search that forgives typing mistakes, and a built-in word list that notices two tags with the same meaning all run on your computer. Nothing is sent away to be analyzed.</p>
@@ -187,7 +190,7 @@ figure{margin:32px 0}figcaption{color:var(--soft);font-size:15px;margin-top:12px
 <section class="principle" id="p7">
 <div class="p-head"><span class="p-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.6-4.6"/></svg></span><div><span class="p-num">Principle 07</span><h2>Thoughtful in the small things</h2></div></div>
 <p class="say">Undo with a countdown, rows that never jump, close matches set apart, folder headings that stay in view, a one-minute tour.</p>
-<p>Most of those 146 versions were small. Each one moved Markhaven a little closer to how it should feel.</p>
+<p>Most of those 152 versions were small. Each one moved Markhaven a little closer to how it should feel.</p>
 <h3>Nothing jumps under your pointer</h3>
 <p>You click where you are looking, so the thing you are looking at has to stay where it is. Ticking a bookmark never moves the list. The Sort button is as wide as its longest label, so choosing another order shifts nothing beside it. A link that has nothing to do right now is greyed out, never hidden, and its line stays put.</p>
 <p>Once, a group’s heading slipped ten pixels when the group opened. Ten pixels is enough to lose your aim. We traced the cause, fixed it, and added a test so that it stays fixed.</p>
@@ -229,7 +232,7 @@ figure{margin:32px 0}figcaption{color:var(--soft);font-size:15px;margin-top:12px
 <h2>What this costs you</h2>
 <p>Choices like these have a price. We would rather you read it here than discover it later.</p>
 <ul>
-<li>There is no sync and no phone app. Markhaven is for desktop browsers built on Chromium, such as Chrome, Edge and Brave.</li>
+<li>There is no sync and no phone app. Markhaven is for Chrome, Edge and similar browsers on a computer.</li>
 <li>Your tags, notes and copies live in one browser profile. If you remove Markhaven without saving a collection first, they are gone.</li>
 <li>Collection and backup files are not encrypted, so keep them somewhere only you can open.</li>
 <li>An offline copy does not keep video or audio, and a page that leans heavily on scripts may look different in its copy.</li>
@@ -245,7 +248,7 @@ figure{margin:32px 0}figcaption{color:var(--soft);font-size:15px;margin-top:12px
 <h2>Still being refined</h2>
 <p>Almost every detail on this page was found by using Markhaven and noticing what got in the way. That work is not finished. If something jumps, reads oddly or slows you down, we want to hear about it.</p>
 <p>The latest changes are listed in plain words inside Markhaven, under About Markhaven, What’s new.</p>
-<p class="cta"><a class="btn" href="index.html">See what Markhaven does</a><a href="index.html#support">Write to us</a></p>
+<p class="cta"><a class="btn" href="index.html">See what Markhaven does</a><a href="feedback.html">Tell us what you think</a></p>
 </section>
 </main>
 <footer>© 2026 Markhaven. This website sets no cookies and loads nothing from other sites.</footer>

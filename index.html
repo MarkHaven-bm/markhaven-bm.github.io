@@ -73,6 +73,7 @@ figure{margin:32px 0}figcaption{color:var(--soft);font-size:15px;margin-top:12px
 .costs li{position:relative;padding-left:26px;margin:10px 0}
 .costs li::before{content:"";position:absolute;left:2px;top:.78em;width:12px;height:2px;background:var(--soft)}
 .closing{margin-top:64px}
+.stores .cta{margin:0}.stores p+p{margin:12px 0 0}.video{max-width:640px}.video img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
 .cta{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:20px}
 .btn{display:inline-block;background:var(--teal);color:var(--bg);text-decoration:none;font-weight:650;padding:10px 18px;border-radius:8px}
 .home h1{max-width:16ch;font-size:clamp(36px,6.5vw,56px);line-height:1.08}
@@ -86,14 +87,23 @@ figure{margin:32px 0}figcaption{color:var(--soft);font-size:15px;margin-top:12px
 </head>
 <body>
 <header><a class="brand" href="index.html"><img src="img/icon.png" alt="">Markhaven</a>
-<nav><a href="philosophy.html">Our philosophy</a><a href="index.html#support">Support</a><a href="privacy.html">Privacy policy</a></nav></header>
+<nav><a href="philosophy.html">Our philosophy</a><a href="feedback.html">Your feedback</a><a href="index.html#support">Support</a><a href="privacy.html">Privacy policy</a></nav></header>
 <main>
 <section class="hero home">
 <h1>Bookmarks you can find again, kept private</h1>
 <p class="lead">Markhaven adds tags, notes and offline copies to your browser’s own bookmarks. Nobody, including us, can read them.</p>
-<p class="stores">Markhaven is on its way to the browser stores. The links will be here soon.</p>
+<div class="stores">
+<p class="cta"><a class="btn" href="https://chromewebstore.google.com/detail/akbapjmcdaaklmiilebmficeobdcamah">Get it for Chrome</a><a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/feinhaogpjboodgacihjpdcmjebgdfoh">Get it for Edge</a></p>
+<p>Free. If you use another browser that takes extensions from the Chrome Web Store, the Chrome link works there too.</p>
+</div>
 </section>
 <img class="shot" src="img/manager.png" width="1280" height="800" alt="The Markhaven window: tags on the left and a list of bookmarks with their tags and notes.">
+<section class="band">
+<h2>Why we made Markhaven</h2>
+<p>Over the years we collected hundreds of bookmarks in the browsers of our personal computers and a work laptop. When we looked for a bookmark manager, each one we came across asked for something we did not want to give. Some keep your bookmarks on their server. Others have to be hosted on a server of your own, and still others come with a subscription or a purchase price. They fell short in other ways too. Some are strong in certain areas but lack features that are nice to have, and others are clunky to use.</p>
+<p>So we started to build one that is private, safe, free, feature-rich, and so intuitive that it feels like part of the browser.</p>
+<p>Everything Markhaven does today is free and will stay free.</p>
+</section>
 <section class="band">
 <h2>What it does</h2>
 <p>You saved the page for a reason. Markhaven keeps the reason with it, and helps you find the page again.</p>
@@ -110,10 +120,12 @@ figure{margin:32px 0}figcaption{color:var(--soft);font-size:15px;margin-top:12px
 <h2>Private by design</h2>
 <p class="promise">Nobody, including us, can read your bookmarks.</p>
 <p>Markhaven has no account, no server and no tracking. It contacts a website only when you save a copy of a page or check your links, and it goes there directly. The <a href="privacy.html">privacy policy</a> has the details.</p>
+<figure class="video"><a href="https://www.youtube.com/watch?v=PDPGRc-_LDs"><img src="img/video-privacy.png" width="1280" height="720" alt="Cover of the video: nobody, including us, can read your bookmarks."></a>
+<figcaption><a href="https://www.youtube.com/watch?v=PDPGRc-_LDs">Watch on YouTube</a> (45 seconds) · <a href="https://www.youtube.com/channel/UCLWC_8383795t5C7uuXDP6w">More videos</a></figcaption></figure>
 </section>
 <section class="band">
 <h2>Made with care</h2>
-<p>Markhaven does one small job, and we have spent 146 versions on how that should feel. Seven principles came out of that work, from a privacy promise we can actually keep to a list that holds still under your pointer.</p>
+<p>Markhaven does one small job, and we have spent 152 versions on how that should feel. Seven principles came out of that work, from a privacy promise we can actually keep to a list that holds still under your pointer.</p>
 <ol class="index" aria-label="The seven principles">
 <li><a href="philosophy.html#p1"><span>01</span>Private by design</a></li>
 <li><a href="philosophy.html#p2"><span>02</span>Asks for little</a></li>
@@ -124,6 +136,11 @@ figure{margin:32px 0}figcaption{color:var(--soft);font-size:15px;margin-top:12px
 <li><a href="philosophy.html#p7"><span>07</span>Thoughtful in the small things</a></li>
 </ol>
 <p class="cta"><a class="btn" href="philosophy.html">Read our philosophy</a></p>
+</section>
+<section class="band">
+<h2>Tell us what would make it better</h2>
+<p>Ask for a feature, leave a comment or write a review, and see where each idea stands and why.</p>
+<p class="cta"><a class="btn" href="feedback.html">Your feedback</a></p>
 </section>
 <section class="band">
 <h2 id="support">Support</h2>
