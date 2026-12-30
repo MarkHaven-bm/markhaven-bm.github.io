@@ -61,10 +61,6 @@ figure{margin:32px 0}figcaption{color:var(--soft);font-size:15px;margin-top:12px
 .toast:hover::after{animation-play-state:paused}
 @keyframes run{from{transform:scaleX(1)}to{transform:scaleX(0)}}
 @media(prefers-reduced-motion:reduce){.toast::after{animation:none;transform:scaleX(.6)}}
-.measures{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px 32px;margin:24px 0 0}
-.measure{border-top:3px solid var(--teal);padding-top:12px}
-.measure strong{display:block;font-size:42px;line-height:1.1;color:var(--teal);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-.measure span{display:block;margin-top:6px;color:var(--soft);font-size:16px;line-height:1.5}
 .ticks{list-style:none;padding:0;margin:20px 0 0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:0 40px}
 .ticks li{position:relative;margin:0;padding:11px 0 11px 30px;border-top:1px solid var(--line);font-size:16px;line-height:1.5}
 .ticks li::before{content:"";position:absolute;left:4px;top:17px;width:13px;height:7px;border-left:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(-45deg)}
@@ -198,7 +194,7 @@ nav{width:100%;justify-content:space-between;gap:4px 8px;font-size:clamp(12px,3.
 <section class="principle" id="p7">
 <div class="p-head"><span class="p-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.6-4.6"/></svg></span><div><span class="p-num">Principle 07</span><h2>Thoughtful in the small things</h2></div></div>
 <p class="say">A few seconds to bring back a bookmark you removed by mistake. Tick boxes that are easy to hit. Search results that list exact matches first and similar spellings below. Folder names that stay in view as you scroll.</p>
-<p>Most of the changes we made were small. Each one moved Markhaven a little closer to how it should feel.</p>
+<p>Most of the changes we made were small. Each one moved Markhaven a little closer to how it should feel. When something felt slow or awkward, we measured it before we changed it.</p>
 <h3>Tick boxes that are easy to hit</h3>
 <p>A tick box is a small target. When you tidy up a long list you aim for it again and again, and a near miss used to open the bookmark for editing instead of ticking it.</p>
 <p>So we made the target much larger than the box. The whole left end of a bookmark’s row now works as the tick box, from the top of the row to the bottom, including the tile with the site’s letter. It lights up under your pointer, so you know you have it before you click.</p>
@@ -212,13 +208,6 @@ nav{width:100%;justify-content:space-between;gap:4px 8px;font-size:clamp(12px,3.
 <h3>It points things out. You decide.</h3>
 <p>Markhaven notices things: a page bookmarked twice, a link that looks broken, a tag spelled two ways. It never acts on them by itself. Duplicates are shown, never blocked. Broken links get a mark. Look-alike tags are offered for merging, and “Not the same” settles the question for good.</p>
 <p>The same restraint applies when it takes tracking bits such as “utm_source” off the address of a new bookmark. We tested cleverer rules, like removing anything long and random. They took out a video playlist, the key to a shared file and a meeting password, so we do not use them. One exception shows the spirit of it: an unsubscribe link keeps the tracking bit it needs in order to work.</p>
-<h3>Measured, not guessed</h3>
-<p>When something felt slow or awkward, we counted before we changed it.</p>
-<div class="measures">
-<div class="measure"><strong>79</strong><span>presses of the Tab key to get from the search box to the first bookmark, in a library with 60 tags. The whole tag list is now a single stop.</span></div>
-<div class="measure"><strong>10×</strong><span>faster to save a tag in a library of 20,000 bookmarks. It took about a second. It now takes about a tenth of one.</span></div>
-<div class="measure"><strong>1</strong><span>typing mistake forgiven in a word of five to eight letters, and two in a longer one. Short words and numbers have to match as typed.</span></div>
-</div>
 <h3>Not needed, done anyway</h3>
 <p>Markhaven would work without any of these. We did them anyway, because quality lives in the details.</p>
 <ul class="ticks">

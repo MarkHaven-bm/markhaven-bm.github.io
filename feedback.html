@@ -61,10 +61,6 @@ figure{margin:32px 0}figcaption{color:var(--soft);font-size:15px;margin-top:12px
 .toast:hover::after{animation-play-state:paused}
 @keyframes run{from{transform:scaleX(1)}to{transform:scaleX(0)}}
 @media(prefers-reduced-motion:reduce){.toast::after{animation:none;transform:scaleX(.6)}}
-.measures{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px 32px;margin:24px 0 0}
-.measure{border-top:3px solid var(--teal);padding-top:12px}
-.measure strong{display:block;font-size:42px;line-height:1.1;color:var(--teal);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-.measure span{display:block;margin-top:6px;color:var(--soft);font-size:16px;line-height:1.5}
 .ticks{list-style:none;padding:0;margin:20px 0 0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:0 40px}
 .ticks li{position:relative;margin:0;padding:11px 0 11px 30px;border-top:1px solid var(--line);font-size:16px;line-height:1.5}
 .ticks li::before{content:"";position:absolute;left:4px;top:17px;width:13px;height:7px;border-left:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(-45deg)}

@@ -61,10 +61,6 @@ figure{margin:32px 0}figcaption{color:var(--soft);font-size:15px;margin-top:12px
 .toast:hover::after{animation-play-state:paused}
 @keyframes run{from{transform:scaleX(1)}to{transform:scaleX(0)}}
 @media(prefers-reduced-motion:reduce){.toast::after{animation:none;transform:scaleX(.6)}}
-.measures{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px 32px;margin:24px 0 0}
-.measure{border-top:3px solid var(--teal);padding-top:12px}
-.measure strong{display:block;font-size:42px;line-height:1.1;color:var(--teal);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-.measure span{display:block;margin-top:6px;color:var(--soft);font-size:16px;line-height:1.5}
 .ticks{list-style:none;padding:0;margin:20px 0 0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:0 40px}
 .ticks li{position:relative;margin:0;padding:11px 0 11px 30px;border-top:1px solid var(--line);font-size:16px;line-height:1.5}
 .ticks li::before{content:"";position:absolute;left:4px;top:17px;width:13px;height:7px;border-left:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(-45deg)}
@@ -120,7 +116,7 @@ nav{width:100%;justify-content:space-between;gap:4px 8px;font-size:clamp(12px,3.
 <dl class="features">
 <div><span class="f-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12V5a1 1 0 0 1 1-1h7l8 8-8 8z"/><circle cx="8.5" cy="8.5" r="1.2"/></svg></span><dt>Tags and notes</dt><dd>Put each bookmark in a folder, give it tags, and write a note to remind yourself why you saved it.</dd></div>
 <div><span class="f-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></span><dt>Offline copies</dt><dd>Save a page or a PDF and read it later, even if it disappears from the web.</dd></div>
-<div><span class="f-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.6-4.6"/></svg></span><dt>Forgiving search</dt><dd>Find a bookmark even with a typing mistake, or search inside the offline copies you saved along with the bookmark.</dd></div>
+<div><span class="f-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.6-4.6"/></svg></span><dt>Forgiving search</dt><dd>Find a bookmark even with a typing mistake in a word, or two in a long one. You can also search inside the offline copies you saved along with the bookmark.</dd></div>
 <div><span class="f-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4l9 16H3z"/><path d="M12 10v5M12 17.6v.2"/></svg></span><dt>Broken links and duplicates</dt><dd>Check which bookmarked sites are no longer there and which ones you have bookmarked twice. You decide what goes.</dd></div>
 <div><span class="f-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></svg></span><dt>Your browser’s own bookmarks</dt><dd>Markhaven works on top of the bookmarks you already have. Uninstall Markhaven, and your plain bookmarks stay.</dd></div>
 <div><span class="f-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h16v11H4z"/><path d="M4 8l2-4h12l2 4M10 12h4"/></svg></span><dt>Easy to move</dt><dd>Save everything in one file and load it on another computer.</dd></div>
