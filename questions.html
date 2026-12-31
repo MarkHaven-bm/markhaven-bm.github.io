@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markhaven: fair questions</title>
+<meta name="description" content="Couldn’t my AI do this? Aren’t my browser’s bookmarks enough? Short, plain answers about Markhaven.">
+<link rel="icon" href="img/icon.png">
+<style>
+:root{--ink:#1d2526;--soft:#4d5a5c;--line:#d5dedf;--teal:#0b5d63;--tint:#e6f3f4;--bg:#fff}
+@media(prefers-color-scheme:dark){:root{--ink:#e6ebeb;--soft:#a9b5b6;--line:#304144;--teal:#7fd0d7;--tint:#153034;--bg:#101819}}
+*{box-sizing:border-box}a{overflow-wrap:anywhere}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--teal)}header,main,footer{max-width:960px;margin:0 auto;padding:24px 16px}
+header{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.brand{display:flex;gap:12px;align-items:center;font-weight:650;font-size:20px;color:var(--ink);text-decoration:none}.brand img{width:36px;height:36px}
+nav{display:flex;flex-wrap:wrap;gap:20px}h1{font-size:clamp(32px,6vw,48px);line-height:1.12;letter-spacing:-.02em;margin:32px 0 16px;max-width:17ch;text-wrap:balance}
+h2{font-size:24px;line-height:1.25;margin:48px 0 12px}p,ul{max-width:66ch}li{margin:6px 0}.lead{font-size:20px;color:var(--soft)}
+.stores{background:var(--tint);border-radius:8px;padding:16px 20px;margin:24px 0}
+.shot{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;margin:32px 0}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px 40px;margin:0}dt{font-weight:650}dd{margin:4px 0 0;color:var(--soft)}
+footer{margin-top:48px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}.date{color:var(--soft)}
+:root{--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+.eyebrow{font-size:14px;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin:32px 0 0}
+.hero h1{margin-top:10px;max-width:13ch;font-size:clamp(38px,7.5vw,62px);line-height:1.05}
+.hero .lead{max-width:40ch;font-size:clamp(20px,2.7vw,24px);line-height:1.45;color:var(--ink)}
+.facts{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:28px 32px;border-top:1px solid var(--line);padding:24px 0 0;margin:40px 0 0}
+.facts dt{font-size:15px;line-height:1.3;font-weight:650}
+.facts dt b{display:block;font-size:44px;line-height:1.05;font-weight:650;color:var(--teal);font-variant-numeric:tabular-nums;letter-spacing:-.02em;margin-bottom:6px}
+.index{list-style:none;padding:0;margin:48px 0 0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 40px}
+.index li{margin:0;border-top:1px solid var(--line)}
+.index a{display:flex;gap:14px;padding:12px 0;text-decoration:none;color:var(--ink);font-weight:600}
+.index a span{flex:none;color:var(--teal);font-variant-numeric:tabular-nums}
+.index a:hover,.index a:focus-visible{color:var(--teal)}
+.principle{border-top:1px solid var(--line);margin-top:64px;padding-top:40px;scroll-margin-top:12px}
+.p-head{display:flex;gap:16px;align-items:center;margin:0 0 20px}
+.p-icon{flex:none;width:52px;height:52px;border-radius:50%;background:var(--tint);color:var(--teal);display:grid;place-items:center}
+.p-icon svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.p-num{display:block;font-size:13px;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+.p-head h2{margin:2px 0 0;font-size:clamp(25px,4vw,32px);letter-spacing:-.01em;text-wrap:balance}
+.say{font-family:var(--serif);font-style:italic;font-size:clamp(19px,2.6vw,23px);line-height:1.45;border-left:3px solid var(--teal);padding:2px 0 2px 20px;margin:0 0 24px;max-width:34em}
+.promise{font-family:var(--serif);font-size:clamp(28px,5vw,42px);line-height:1.2;color:var(--teal);margin:28px 0;max-width:22ch;text-wrap:balance}
+h3{font-size:20px;line-height:1.3;margin:40px 0 8px}
+figure{margin:32px 0}figcaption{color:var(--soft);font-size:15px;margin-top:12px;max-width:66ch}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.panel{border:1px solid var(--line);border-radius:10px;padding:20px}
+.panel.ours{border-color:var(--teal);background:var(--tint)}
+.panel h4{margin:0 0 14px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.panel.ours h4{color:var(--teal)}
+.panel p{margin:14px 0 0;font-size:15px;line-height:1.5;color:var(--soft)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.hop{display:inline-flex;align-items:center;gap:8px}
+.node{border:1.5px solid var(--ink);border-radius:8px;padding:6px 10px;font-size:14px;font-weight:600;background:var(--bg)}
+.node.ghost{border-style:dashed;border-color:var(--soft);color:var(--soft);font-weight:500}
+.arrow{color:var(--soft)}
+.dots{display:block;width:100%;max-width:340px;height:auto}
+.dots .on{fill:var(--teal)}.dots .off{fill:none;stroke:var(--soft);stroke-width:1.2;opacity:.55}
+.stage{border:1px solid var(--line);border-radius:10px;padding:32px 16px;display:grid;place-items:center}
+.toast{position:relative;overflow:hidden;display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;max-width:100%;background:var(--tint);border:1.5px solid var(--teal);border-radius:8px;padding:10px 16px 14px;font-size:15px}
+.toast b{color:var(--teal);text-decoration:underline;font-weight:650}
+.toast i{font-style:normal;color:var(--soft)}
+.toast::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--teal);transform-origin:left;animation:run 7s linear infinite}
+.toast:hover::after{animation-play-state:paused}
+@keyframes run{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+@media(prefers-reduced-motion:reduce){.toast::after{animation:none;transform:scaleX(.6)}}
+.ticks{list-style:none;padding:0;margin:20px 0 0;max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:0 40px}
+.ticks li{position:relative;margin:0;padding:11px 0 11px 30px;border-top:1px solid var(--line);font-size:16px;line-height:1.5}
+.ticks li::before{content:"";position:absolute;left:4px;top:17px;width:13px;height:7px;border-left:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(-45deg)}
+.costs{border:1px solid var(--line);border-radius:10px;padding:4px 24px 16px;margin-top:64px}
+.costs h2{margin-top:24px}.costs ul{list-style:none;padding:0}
+.costs li{position:relative;padding-left:26px;margin:10px 0}
+.costs li::before{content:"";position:absolute;left:2px;top:.78em;width:12px;height:2px;background:var(--soft)}
+.closing{margin-top:64px}
+.stores .from{margin:0 0 10px;font-weight:650}.stores .cta{margin:0}.stores p+p{margin:12px 0 0}.video{max-width:640px}.video img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+.cta{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:20px}
+.btn{display:inline-block;background:var(--teal);color:var(--bg);text-decoration:none;font-weight:650;padding:10px 18px;border-radius:8px}
+.home h1{max-width:16ch;font-size:clamp(36px,6.5vw,56px);line-height:1.08}
+.band{border-top:1px solid var(--line);margin-top:64px;padding-top:8px}
+.band h2{font-size:clamp(24px,3.4vw,28px);letter-spacing:-.01em}
+.features{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px 40px;margin-top:28px}
+.features div{display:grid;grid-template-columns:44px 1fr;column-gap:14px;align-content:start}
+.f-icon{grid-row:1/3;width:44px;height:44px;border-radius:50%;background:var(--tint);color:var(--teal);display:grid;place-items:center}
+.f-icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.questions .band{margin-top:36px}.questions .band h2{margin-top:32px}
+html{scroll-padding:76px 0 52px}
+body{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}main{width:100%;flex:1 0 auto}
+header,footer{position:sticky;z-index:10;width:100%;max-width:none;background:var(--bg);padding:12px max(16px,calc(50% - 464px))}
+header{top:0;border-bottom:1px solid var(--line)}footer{bottom:0;font-size:14px;line-height:1.4;padding-top:9px;padding-bottom:9px}
+@media(max-width:680px){html{scroll-padding:94px 0 60px}header{gap:2px 16px;padding-top:8px;padding-bottom:4px}.brand{gap:10px;font-size:18px}.brand img{width:28px;height:28px}
+nav{width:100%;justify-content:space-between;gap:4px 8px;font-size:clamp(12px,3.4vw,15px)}nav a{padding:6px 0}footer{font-size:12px;padding-top:6px;padding-bottom:6px}}
+@media(max-width:350px){html{scroll-padding-top:128px}}
+@media(max-height:300px){header,footer{position:static}html{scroll-padding:0}}
+@media print{header,footer{position:static}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html"><img src="img/icon.png" alt="">Markhaven</a>
+<nav><a href="philosophy.html">Our philosophy</a><a href="feedback.html">Your feedback</a><a href="index.html#support">Support</a><a href="privacy.html">Privacy policy</a></nav></header>
+<main>
+<div class="questions">
+<section class="hero home">
+<h1>Fair questions</h1>
+<p class="lead">What we would ask, too, before adding one more thing to a browser.</p>
+</section>
+<section class="band">
+<h2>Couldn’t my AI sort my bookmarks for me?</h2>
+<p>It probably could, once. If you have a few dozen bookmarks and want them in folders, an assistant may be all you need.</p>
+<p>With a longer list, a few things are worth knowing first. The assistant has to read all of it, and the pages a person saves say a good deal about that person. It can leave a link out or change one, so compare the result with what you gave it. And the bookmarks you add next week are not in it.</p>
+<p>Markhaven does the part that keeps coming back. It suggests tags as you save, tells you when you already have the page, and keeps your note with it. If you have already had an AI tidy up, that is fine too. Markhaven works with the bookmarks in your browser, whoever put them in order.</p>
+</section>
+<section class="band">
+<h2>What if my AI runs in my browser, or on my own computer?</h2>
+<p>Some assistants can change your bookmarks directly, usually through an extension. Before you let one, find out what it reads, where that goes, and how you would undo a change you did not want.</p>
+<p>If it runs entirely on your own computer, your list stays private and we have no quarrel with it. You would still need somewhere to keep the tags, the notes and the offline copies. That is what Markhaven is.</p>
+</section>
+<section class="band">
+<h2>Does Markhaven use AI?</h2>
+<p>The extension does not. Suggested tags come from tags you already use, your folder names, and the words in a page’s title and address. Tags with the same meaning are found with an English word list that comes with Markhaven. Nothing in your library is sent to an AI.</p>
+<p>Like a lot of software today, Markhaven’s code is written with AI. What Markhaven should do, and what it must never do, are our decisions.</p>
+</section>
+<section class="band">
+<h2>Couldn’t I have an AI build one for me?</h2>
+<p>You could, and it can be a good project. A first version comes quickly. The time goes into everything after that: what happens to your notes when a bookmark moves, whether a backup really loads again, what to do when the browser changes. Markhaven has already been through that, and it is free.</p>
+</section>
+<section class="band">
+<h2>Why pay for a bookmark manager?</h2>
+<p>You don’t have to. Markhaven is free, and everything it does today will stay free. <a href="philosophy.html#money">What it costs in money</a> says what we would do if we ever asked for any.</p>
+</section>
+<section class="band">
+<h2>Aren’t my browser’s bookmarks enough?</h2>
+<p>They may be. If you find what you saved, you need nothing else.</p>
+<p>Once the list gets long, a title and a folder are often too little to go on. Markhaven adds tags, notes and offline copies to the same bookmarks. If you remove it, the bookmarks stay where they were.</p>
+</section>
+<section class="band">
+<h2>Why save a page when I can search for it again?</h2>
+<p>A new search, or an AI, will find you a page on the subject. It may not be the one you chose, and that one may be gone. Pew Research Center found that <a href="https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/">more than a third of the web pages from 2013 could no longer be opened</a> ten years later. An offline copy is there either way, with your note on why you kept it.</p>
+</section>
+<section class="band">
+<h2>How do I know nothing is sent to you?</h2>
+<p>You can check. We have no server for your bookmarks to go to. The only websites Markhaven contacts are those you ask it to save or check, and your browser’s developer tools show every request it makes. The code in the installed extension is readable too.</p>
+</section>
+<section class="band">
+<h2>What if you stop working on it?</h2>
+<p>You keep what you have. The bookmarks belong to your browser. A saved collection holds a standard bookmarks file and offline copies that open in any browser, without Markhaven.</p>
+</section>
+</div>
+</main>
+<footer>© 2026 Markhaven. This website sets no cookies and loads nothing from other sites.</footer>
+</body>
+</html>
