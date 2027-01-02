@@ -182,7 +182,7 @@ nav{width:100%;justify-content:space-between;gap:4px 8px;font-size:clamp(12px,3.
 <p class="say">A feature looks and works the same in the manager and the popup.</p>
 <p>Markhaven has two doors: a full page we call the manager, and a small popup on the toolbar. We wanted you to learn it once. The same search, the same folder picker, the same words on the same buttons.</p>
 <p>Keeping that true is mostly a matter of catching drift. At one point the three filters had each grown their own way of being cleared: a small ×, a link reading “All folders”, and a “Clear all”. Now each has the same “Clear all” in the same place. Another time we noticed that the popup’s backup reminder had slipped into shorter words of its own. We put the manager’s sentence back, although it takes more room there.</p>
-<p>A few things do have to differ, because the popup is small and closes when you click away. The manager removes a bookmark at once and offers Undo. The popup asks first, since its Undo would vanish with it. Each difference like that is a decision, and we keep them all on one list.</p>
+<p>A few things do have to differ, because the popup is small and closes when you click away. The manager deletes an offline copy at once and offers Undo. The popup asks first, since its Undo would vanish with it. Each difference like that is a decision, and we keep them all on one list.</p>
 </section>
 <section class="principle" id="p6">
 <div class="p-head"><span class="p-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10c3-4 6-4 9 0s6 4 9 0M3 16c3-4 6-4 9 0s6 4 9 0"/></svg></span><div><span class="p-num">Principle 06</span><h2>Calm and light</h2></div></div>
@@ -193,16 +193,16 @@ nav{width:100%;justify-content:space-between;gap:4px 8px;font-size:clamp(12px,3.
 </section>
 <section class="principle" id="p7">
 <div class="p-head"><span class="p-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.6-4.6"/></svg></span><div><span class="p-num">Principle 07</span><h2>Thoughtful in the small things</h2></div></div>
-<p class="say">A few seconds to bring back a bookmark you removed by mistake. Tick boxes that are easy to hit. Search results that list exact matches first and similar spellings below. Folder names that stay in view as you scroll.</p>
+<p class="say">Thirty days to bring back a bookmark you removed by mistake. Tick boxes that are easy to hit. Search results that list exact matches first and similar spellings below. Folder names that stay in view as you scroll.</p>
 <p>Most of the changes we made were small. Each one moved Markhaven a little closer to how it should feel. When something felt slow or awkward, we measured it before we changed it.</p>
 <h3>Tick boxes that are easy to hit</h3>
 <p>A tick box is a small target. When you tidy up a long list you aim for it again and again, and a near miss used to open the bookmark for editing instead of ticking it.</p>
 <p>So we made the target much larger than the box. The whole left end of a bookmark’s row now works as the tick box, from the top of the row to the bottom, including the tile with the site’s letter. It lights up under your pointer, so you know you have it before you click.</p>
 <h3>Mistakes are cheap</h3>
-<p>Markhaven rarely asks “Are you sure?”. It does what you asked and offers Undo, on a message with a thin bar that runs down over seven seconds. Rest your pointer on the message and the countdown waits for you. It waits while you are on another tab, too. Where something truly cannot be undone, Markhaven says so and asks first. And the edit panel saves as you go, down to a note typed in the last second before you closed the tab.</p>
+<p>Markhaven rarely asks “Are you sure?”. It does what you asked and offers Undo, on a message with a thin bar that runs down over seven seconds. Rest your pointer on the message and the countdown waits for you. It waits while you are on another tab, too. After that, a bookmark or folder you removed stays in Recently removed for 30 days, on your computer only, and you can put it back with everything it had. Where something truly cannot be undone, Markhaven says so and asks first. And the edit panel saves as you go, down to a note typed in the last second before you closed the tab.</p>
 <figure>
-<div class="stage"><div class="toast" role="img" aria-label="A sketch of the Undo message: Removed “A page you saved”, with tags, note and copy. Undo. A thin bar under the words runs down.">
-<span>Removed “A page you saved”, with tags, note and copy.</span><b>Undo</b><i>×</i></div></div>
+<div class="stage"><div class="toast" role="img" aria-label="A sketch of the Undo message: Removed “A page you saved”, with tags, note and offline copy. Kept for 30 days in Recently removed. Undo. A thin bar under the words runs down.">
+<span>Removed “A page you saved”, with tags, note and offline copy. Kept for 30 days in Recently removed.</span><b>Undo</b><i>×</i></div></div>
 <figcaption>A sketch of the Undo message. Rest your pointer on it and the bar waits, as it does in Markhaven.</figcaption>
 </figure>
 <h3>It points things out. You decide.</h3>
